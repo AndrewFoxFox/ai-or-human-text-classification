@@ -1,0 +1,25 @@
+# University material
+*.docx
+*.pptx
+*.pdf
+
+# Notes, drafts and templates
+*.md
+!README.md
+drafts/
+notes/
+templates/
+
+# Data (not included, see the README)
+*.csv
+
+# Saved models and checkpoints
+checkpoints/
+saved_embeddings/
+*.pkl
+
+# Python and Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
